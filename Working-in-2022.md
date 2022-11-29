@@ -1,0 +1,3 @@
+Sorry don't know if this'll work but I couldn't find another way to reach you - think this'll work on a Mac with Bitwig in 2022? Does it require 'automap' software to work?
+Considering buying one of these old controllers 'cos it looks perfect for what I need...
+Thanks!
